@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seller Registration | AgriMarket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="seller">
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo" data-i18n="nav.logo">AgriMarket</a>
+      <div class="nav-links">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="products.html" data-i18n="nav.products">Products</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="export.html" data-i18n="nav.export">Export</a>
+        <a href="seller.html" data-i18n="nav.seller">Seller Hub</a>
+        <a href="buyer.html" data-i18n="nav.buyer">Buyer Hub</a>
+        <a href="cart.html" class="cart-link"><span data-i18n="nav.cart">Cart</span> (<span id="cart-count">0</span>)</a>
+      </div>
+      <button id="langToggle" class="language-toggle">KN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section seller-hero">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="seller.heroEyebrow">Certified harvest onboarding</p>
+        <h1 data-i18n="seller.heroTitle">Register as a Seller</h1>
+        <p class="lead" data-i18n="seller.heroSubtitle">Share your farm profile, showcase traceability records, and access transparent buyer demand.</p>
+        <ul class="highlight-list">
+          <li data-i18n="seller.highlight1">Dedicated agronomists to review your soil and residue data.</li>
+          <li data-i18n="seller.highlight2">Verified inquiries from domestic and export procurement teams.</li>
+          <li data-i18n="seller.highlight3">WhatsApp and email updates across every trade milestone.</li>
+        </ul>
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <h3>1,800+</h3>
+            <p data-i18n="seller.metricsFarmers">Registered farmer partners</p>
+          </article>
+          <article class="metric-card">
+            <h3>62</h3>
+            <p data-i18n="seller.metricsStates">District clusters supported</p>
+          </article>
+          <article class="metric-card">
+            <h3>120+</h3>
+            <p data-i18n="seller.metricsBuyers">Active wholesale buyers</p>
+          </article>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-card">
+          <h3 data-i18n="seller.visualTitle">Weekly Quality Clinics</h3>
+          <p data-i18n="seller.visualText">Upload lab reports, irrigation logs, and harvest photos to fast-track approvals.</p>
+          <a href="export.html" class="btn secondary" data-i18n="seller.visualCta">See export desk</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="seller.title">Register as a Seller</h2>
+      <p class="lead" data-i18n="seller.lead">Share your farm profile to receive verified inquiries for your harvest.</p>
+      <div class="form-card">
+        <form data-validate>
+          <label data-i18n="seller.nameLabel">Full Name
+            <input type="text" required data-i18n-placeholder="seller.nameLabel" placeholder="Full Name">
+          </label>
+          <label data-i18n="seller.locationLabel">Farm Location
+            <input type="text" required data-i18n-placeholder="seller.locationLabel" placeholder="Farm Location">
+          </label>
+          <label data-i18n="seller.productLabel">Primary Produce
+            <input type="text" required data-i18n-placeholder="seller.productLabel" placeholder="Primary Produce">
+          </label>
+          <label data-i18n="seller.contactLabel">Contact Number / Email
+            <input type="text" required data-i18n-placeholder="seller.contactLabel" placeholder="Contact Number / Email">
+          </label>
+          <button class="btn" data-i18n="seller.submit">Submit Seller Profile</button>
+          <p class="success-msg" data-message="seller.success" style="display:none"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="seller.benefitsTitle">Why sell through AgriMarket?</h2>
+      <p class="lead" data-i18n="seller.benefitsLead">Get predictable demand, transparent pricing, and agronomy support from day one.</p>
+      <div class="grid grid-3 seller-benefits">
+        <article class="card">
+          <h3 data-i18n="seller.benefit1Title">Traceability kits</h3>
+          <p data-i18n="seller.benefit1Text">Digital field diaries, QR tags, and lab workflows to prove organic compliance.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="seller.benefit2Title">Harvest financing</h3>
+          <p data-i18n="seller.benefit2Text">Bridge crop cycle costs with low-interest inputs and pay-later logistics.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="seller.benefit3Title">Market intelligence</h3>
+          <p data-i18n="seller.benefit3Text">Price discovery dashboards and buyer grade expectations in real time.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="seller.processTitle">Onboarding in four simple steps</h2>
+      <p class="lead" data-i18n="seller.processLead">Our agronomists stay connected with you across each milestone.</p>
+      <div class="timeline">
+        <div class="timeline-step">
+          <span>1</span>
+          <div>
+            <h3 data-i18n="seller.step1Title">Submit farm dossier</h3>
+            <p data-i18n="seller.step1Text">Share land records, certification IDs, and preferred harvest windows.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <span>2</span>
+          <div>
+            <h3 data-i18n="seller.step2Title">Virtual audit & sampling</h3>
+            <p data-i18n="seller.step2Text">We guide residue sampling and verify crop condition over video.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <span>3</span>
+          <div>
+            <h3 data-i18n="seller.step3Title">Match with buyers</h3>
+            <p data-i18n="seller.step3Text">Access a shortlist of buyers with demand that fits your acreage.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <span>4</span>
+          <div>
+            <h3 data-i18n="seller.step4Title">Dispatch & payments</h3>
+            <p data-i18n="seller.step4Text">We coordinate cold-chain slots, documents, and milestone-based payouts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section seller-resource">
+      <div class="card">
+        <h2 data-i18n="seller.supportTitle">Resources to keep you export-ready</h2>
+        <p data-i18n="seller.supportLead">Download templates and get help from our farmer experience desk.</p>
+        <ul class="support-list">
+          <li data-i18n="seller.supportPoint1">Residue testing checklist with sample courier partners.</li>
+          <li data-i18n="seller.supportPoint2">Moisture control guide for spices, grains, and tender greens.</li>
+          <li data-i18n="seller.supportPoint3">WhatsApp alerts on grade premiums, logistics windows, and payments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="cta-banner seller-cta">
+        <h2 data-i18n="seller.ctaTitle">Need help with bulk or export orders?</h2>
+        <p data-i18n="seller.ctaText">Work with our export desk to bundle produce across farmer groups and secure better rates.</p>
+        <a class="btn" href="export.html" data-i18n="seller.ctaButton">Talk to export desk</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div>
+        <h3 data-i18n="footer.aboutTitle">About AgriMarket</h3>
+        <p data-i18n="footer.aboutText">We connect organic farmers with transparent buyers to build resilient food systems.</p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.quickLinks">Quick Links</h3>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="products.html" data-i18n="nav.products">Products</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.contactTitle">Contact</h3>
+        <p data-i18n="footer.contactText">email: hello@agrimarket.org | +91 99126 XXXXX</p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.socialTitle">Social</h3>
+        <p data-i18n="footer.socialText">Follow us for crop updates and trade stories.</p>
+      </div>
+    </div>
+    <p class="footer-bottom" data-i18n="footer.copy">© 2026 AgriMarket Cooperative. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
